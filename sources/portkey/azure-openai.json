@@ -4341,6 +4341,46 @@
       }
     }
   },
+  "gpt-transcribe": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        },
+        "additional_units": {
+          "request_audio_token": {
+            "price": 0.45
+          },
+          "response_audio_token": {
+            "price": 0
+          }
+        }
+      }
+    }
+  },
+  "gpt-live-transcribe": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        },
+        "additional_units": {
+          "request_audio_token": {
+            "price": 1.7
+          },
+          "response_audio_token": {
+            "price": 0
+          }
+        }
+      }
+    }
+  },
   "gpt-5.2-codex": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -6049,7 +6089,7 @@
                         "price": 0.0001
                       },
                       "cache_write_input_token": {
-                        "price": 0.000625
+                        "price": 0.00125
                       },
                       "additional_units": {
                         "web_search": {
@@ -6081,6 +6121,9 @@
                       "cache_read_input_token": {
                         "price": 0.000025
                       },
+                      "cache_write_input_token": {
+                        "price": 0.0003125
+                      },
                       "additional_units": {
                         "web_search": {
                           "price": 1
@@ -6106,6 +6149,9 @@
                       },
                       "cache_read_input_token": {
                         "price": 0.00005
+                      },
+                      "cache_write_input_token": {
+                        "price": 0.000625
                       },
                       "additional_units": {
                         "web_search": {
@@ -6873,7 +6919,7 @@
                         "price": 0.0001
                       },
                       "cache_write_input_token": {
-                        "price": 0.000625
+                        "price": 0.00125
                       },
                       "additional_units": {
                         "web_search": {
@@ -6905,6 +6951,9 @@
                       "cache_read_input_token": {
                         "price": 0.000025
                       },
+                      "cache_write_input_token": {
+                        "price": 0.0003125
+                      },
                       "additional_units": {
                         "web_search": {
                           "price": 1
@@ -6930,6 +6979,9 @@
                       },
                       "cache_read_input_token": {
                         "price": 0.00005
+                      },
+                      "cache_write_input_token": {
+                        "price": 0.000625
                       },
                       "additional_units": {
                         "web_search": {
