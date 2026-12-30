@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T13:51:17Z",
+  "fetched_at": "2026-12-30T23:23:51Z",
   "sources": {
     "litellm": {
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
